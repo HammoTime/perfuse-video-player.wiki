@@ -1,17 +1,14 @@
-Perfuse plays films and TV from Plex and Jellyfin, and books from Audiobookshelf, on a Windows x64 PC. One server is enough. You can search for a title across your libraries or tune into a channel made from films, episodes or book chapters you already have.
+New here? Start with one server and one title you’d like to play. [Get the Windows x64 installer](https://github.com/HammoTime/perfuse-video-player/releases/latest) · [Connect your first server](https://github.com/HammoTime/perfuse-video-player/wiki/Getting-started#connect-your-first-server)
 
-**First time here?** Download the Windows installer, connect a server you already use and play your first title. [Download Perfuse](https://github.com/HammoTime/perfuse-video-player/releases/latest) · [Getting started](https://github.com/HammoTime/perfuse-video-player/wiki/Getting-started)
+![Perfuse’s Screening Room shows Big Buck Bunny on the Continue Watching shelf and recently added films below](https://raw.githubusercontent.com/HammoTime/perfuse-video-player/main/docs/screenshots/home.png)
+
+This is a Plex server called *Screening Room*. Choose *Big Buck Bunny* to carry on watching. Choose **TV** in the sidebar to see what’s playing across your collection.
 
 ## What would you like to do?
 
-| I want to… | Guide |
-| --- | --- |
-| Decide whether Perfuse suits my servers and internet connection | [Choosing Perfuse on Windows](https://github.com/HammoTime/perfuse-video-player/wiki/Choosing-Perfuse-on-Windows) |
-| Find a title when I can’t remember which server has it | [Libraries and search](https://github.com/HammoTime/perfuse-video-player/wiki/Libraries-and-search) |
-| Tune in to what’s on now and keep my own place for later | [TV and Radio](https://github.com/HammoTime/perfuse-video-player/wiki/TV-and-Radio) |
-| Save a film, episode or book before a trip | [Downloads and offline playback](https://github.com/HammoTime/perfuse-video-player/wiki/Downloads) |
-| Choose a video version, change subtitles or start the next episode | [Video playback](https://github.com/HammoTime/perfuse-video-player/wiki/Video-playback) |
-| Find a chapter, bookmark a passage or set a sleep timer | [Audiobooks](https://github.com/HammoTime/perfuse-video-player/wiki/Audiobooks) |
-| Fix a connection, an empty guide or a playback problem | [Troubleshooting](https://github.com/HammoTime/perfuse-video-player/wiki/Troubleshooting) |
+- **Find a specific film.** Search all your servers, pick a copy, then choose an audio track or subtitles. [Search your libraries](https://github.com/HammoTime/perfuse-video-player/wiki/Libraries-and-search) · [Use the video player](https://github.com/HammoTime/perfuse-video-player/wiki/Video-playback)
+- **Let the guide choose.** Drop into a TV channel or a radio station made from your own collection. [Tune in to TV and Radio](https://github.com/HammoTime/perfuse-video-player/wiki/TV-and-Radio)
+- **Keep listening while you browse.** Collapse a book into the dock, find a chapter or set the sleep timer. [Use the audiobook player](https://github.com/HammoTime/perfuse-video-player/wiki/Audiobooks)
+- **Pack something for a trip.** Save the title before you disconnect and look for **Play** in **Downloads**. [Play offline](https://github.com/HammoTime/perfuse-video-player/wiki/Downloads)
 
-[Perfuse on GitHub](https://github.com/HammoTime/perfuse-video-player)
+[Will Perfuse suit my setup?](https://github.com/HammoTime/perfuse-video-player/wiki/Choosing-Perfuse-on-Windows) · [Fix a connection or playback problem](https://github.com/HammoTime/perfuse-video-player/wiki/Troubleshooting) · [Screenshot credits](https://github.com/HammoTime/perfuse-video-player/blob/main/docs/screenshots/CREDITS.md)

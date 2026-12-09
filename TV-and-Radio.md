@@ -1,36 +1,27 @@
-When you’d like something to watch or listen to, **TV** turns your Plex and Jellyfin films and episodes into scheduled channels. **Radio** does the same for chapters from your Audiobookshelf library. Both guides follow the clock. You can join a film halfway through or listen to a single chapter and keep your own resume point and watched status.
-
 ## Watch a TV channel
 
-1. Connect a Plex or Jellyfin server and make at least one movie or TV library visible.
-2. Select **TV** in the sidebar. Each channel shows what’s **On now**, the minutes remaining and what’s **Up next**.
-3. Select the triangular play button beside the channel name. Playback starts at the current point in the schedule and moves to the next programme automatically.
-4. To return to the guide, move the pointer over the player to reveal the controls and select **Stop TV** (×).
+Open **TV** in the sidebar. Each row is a channel programmed from the films and episodes in your visible Plex and Jellyfin libraries.
 
-In the example below, Comedy has 10 minutes of *Big Buck Bunny* left, with *Caminandes: Llamigos* up next. Your own channels reflect the titles and genres in your visible libraries. Each film or series belongs to one channel at a time, and the channel plays through its rotation before repeating a programme.
+![The TV guide has a play button at the left of each row, the current film and time remaining in the middle, and the next film on the right.](https://raw.githubusercontent.com/HammoTime/perfuse-video-player/main/docs/screenshots/tv.png)
 
-![TV guide showing Variety TV, Comedy and Science Fiction & Fantasy](https://raw.githubusercontent.com/HammoTime/perfuse-video-player/main/docs/screenshots/tv.png)
+Select **▶** beside **Comedy** to join *Big Buck Bunny* with ten minutes left. Stay and *Caminandes: Llamigos* starts next. To leave, move the pointer over the player and select **Stop TV** (×). Your personal Continue Watching position stays where you left it.
 
-To start a film from the beginning or pause it for later, open the title in its library. [Play a film or episode on demand](https://github.com/HammoTime/perfuse-video-player/wiki/Video-playback)
+Each film or series belongs to one channel at a time. The channel goes through its rotation before repeating a programme. To watch from the start, open the film in its library. [Play a film on demand](https://github.com/HammoTime/perfuse-video-player/wiki/Video-playback)
 
 ## Listen to a radio station
 
-1. Connect an Audiobookshelf server with a visible audiobook library. Radio uses books with timed chapters.
-2. Open **Radio** in the sidebar. Read the chapter and book title on each station, then select the station’s play button.
-3. Browse while the station plays. The dock at the bottom of the window shows the station and current programme. Use its speaker control to change the volume or **Stop radio** (×) to end playback.
+Open **Radio** and choose a station’s **▶** button. Radio builds its schedule from timed chapters on Audiobookshelf.
 
-In the guide below, Classics has two minutes of *Down the Rabbit-Hole* left. Tuning in plays those two minutes and carries on to the next scheduled chapter.
+![Three radio stations show the chapter on air and the chapter up next. Classics is playing Down the Rabbit-Hole from Alice’s Adventures in Wonderland.](https://raw.githubusercontent.com/HammoTime/perfuse-video-player/main/docs/screenshots/radio.png)
 
-![Radio guide showing chapters from A Christmas Carol, The Wonderful Wizard of Oz and Alice’s Adventures in Wonderland](https://raw.githubusercontent.com/HammoTime/perfuse-video-player/main/docs/screenshots/radio.png)
+Classics has two minutes of *Down the Rabbit-Hole* left. Listen to those, then stay for the next chapter. The dock shows what’s on while you browse. Choose the speaker for volume or **Stop radio** (×) to leave.
 
-To hear the chapter from the beginning or set a sleep timer, open the book in its library. To take it with you, download it while you’re connected. [Audiobook controls](https://github.com/HammoTime/perfuse-video-player/wiki/Audiobooks) · [Downloads](https://github.com/HammoTime/perfuse-video-player/wiki/Downloads)
+Want to hear how the chapter began? Open the book from its library and choose **Chapters** in the full player. [Listen to a book on demand](https://github.com/HammoTime/perfuse-video-player/wiki/Audiobooks)
 
 ## If the guide is empty
 
-1. Open **Servers & settings → Servers**, expand the server and check **Visible libraries**.
-2. If **TV** is empty, check that a visible library has a film or episode with a known running time. If **Radio** is empty, check that at least one book in a visible library has timed chapters on Audiobookshelf.
-3. Return to **TV** or **Radio** and select **Refresh guide** beside the heading. Channels appear when Perfuse finishes loading eligible titles.
+1. In **Servers & settings → Servers**, expand the server and check **Visible libraries**.
+2. **TV** needs a film or episode with a known running time. **Radio** needs a book with timed chapters.
+3. Reconnect the server if needed, return to the guide and choose **Refresh guide**.
 
-If the server is offline or the sign-in has expired, restore the connection and refresh again. [Troubleshooting](https://github.com/HammoTime/perfuse-video-player/wiki/Troubleshooting)
-
-[Screenshot artwork and credits](https://github.com/HammoTime/perfuse-video-player/blob/main/docs/screenshots/CREDITS.md)
+[Troubleshoot a missing title](https://github.com/HammoTime/perfuse-video-player/wiki/Troubleshooting) · [Screenshot credits](https://github.com/HammoTime/perfuse-video-player/blob/main/docs/screenshots/CREDITS.md)

@@ -1,43 +1,38 @@
-Play a film or episode in its original quality from Plex or Jellyfin. Perfuse opens the file in its built-in player and saves your progress to the server that holds it.
-
 ## Start a film or episode
 
-1. Open a film in a Plex or Jellyfin library. For a series, choose the season and episode. You can also press **Ctrl+K** to find a title across your visible libraries.
-2. If you keep several copies of the same title, look under **Playback → Version** on its detail page and choose the original file you want.
-3. Choose **Play**. If you’ve already started the title, choose **Resume** to carry on or **Play from beginning** to start over.
-4. When you’re done, use **Close player and save progress** at the top left. **Resume** takes you back to that point when you next open the title.
+Open a film in your Plex or Jellyfin library. For a series, choose the season and episode. Here’s *Big Buck Bunny* partway through a viewing.
 
-To watch offline, select a version on the detail page and choose **Download**. When it’s ready, open **Downloads** and choose **Play**. The saved copy keeps its own resume point on this PC. [Save a film, episode or season for offline playback](https://github.com/HammoTime/perfuse-video-player/wiki/Downloads)
+![Big Buck Bunny’s detail page with Resume, Play from beginning and Download](https://raw.githubusercontent.com/HammoTime/perfuse-video-player/main/docs/screenshots/film.png)
+
+Choose **Resume** to carry on, **Play from beginning** to start over, or **Download** to save this copy. New titles show **Play**. If your server has several originals, choose one under **Playback → Version**. [Offline playback](https://github.com/HammoTime/perfuse-video-player/wiki/Downloads)
 
 ## Use the player
 
-Move the pointer over the picture to reveal the controls.
+Move the pointer over the picture to bring up the controls.
 
-| To do this | Use |
+![Native Perfuse video controls over a demo frame from Sintel, with the seek bar and track controls visible](https://raw.githubusercontent.com/HammoTime/perfuse-video-player/main/docs/screenshots/playing.png)
+
+The demo shows *Sintel* paused at **9:01**. Drag the bar to another scene or press **Space** to carry on. When you’re done, choose **Close player and save progress** in the windowed player to resume here next time.
+
+| While watching | Control |
 | --- | --- |
-| Pause or resume | **Space** or the on-screen play/pause button |
-| Replay the last line or skip ahead | **Left** or **Right** arrow to move 10 seconds |
-| Jump to a specific point | Click or drag the playback bar |
-| Change the spoken language or commentary | Select **Audio track** repeatedly to cycle through the file’s embedded tracks |
-| Turn captions on or off | Select **Subtitles** to cycle through embedded tracks and the off setting |
-| Change playback speed | Select the speed button, usually **1×**, and choose a speed from **0.5×** to **2×** |
-| Change the volume | Drag the speaker slider in the full set of controls |
-| Go fullscreen or return to the window | Press **F11** to toggle fullscreen, or **Esc** to leave it |
+| Pause or resume | **Space** |
+| Back or forward ten seconds | **←** or **→** |
+| Change the language or commentary | Cycle **Audio track** |
+| Turn captions on, change track or turn them off | Cycle **Subtitles** |
+| Speed up or slow down | Open the speed button and choose **0.5×** to **2×** |
+| Enter or leave fullscreen | **F11**, or **Esc** to leave |
 
 ### Continue a series
 
-When playing a series from a server, let an episode finish and Perfuse starts the next one when available, including across seasons. Use **Next episode** or **Previous episode** to move through the series yourself. For downloaded episodes, choose the next one from **Downloads**.
+**Previous episode** and **Next episode** work across seasons. If you let an episode finish, the next one starts when available. For downloaded episodes, pick the next one from **Downloads**.
 
 ## Keep video above another window
 
-Choose the **Always on top** pin in the title bar, then resize the playback window. At a small size, Perfuse switches to compact controls. Widen the window again for the full set.
+Select the **Always on top** pin in the title bar and resize the window. Perfuse switches to compact controls when the window gets small.
 
 ## Choose a playback default
 
-Open **Servers & settings → Playback → Preferred original file** if you regularly choose the same type of copy. Select **Server order**, **Highest resolution** or **Lowest resolution**. You can still choose a different version on an individual title.
+Under **Servers & settings → Playback → Preferred original file**, choose **Server order**, **Highest resolution** or **Lowest resolution**. You can override it for an individual title.
 
-The **Buffered** indicator shows how much video Perfuse has read ahead, up to five minutes in its temporary disk cache. The amount available depends on how quickly your connection can deliver the original file.
-
-If the original file keeps buffering or the picture looks wrong, follow the playback checks in [Troubleshooting](https://github.com/HammoTime/perfuse-video-player/wiki/Troubleshooting).
-
-To let a scheduled channel choose what plays next, open **TV** in the sidebar. [Watch a TV channel](https://github.com/HammoTime/perfuse-video-player/wiki/TV-and-Radio#watch-a-tv-channel)
+**Buffered** shows how much of the original is ready on this PC, up to five minutes. If the buffer keeps running out, try a smaller original. [Troubleshoot video or sound](https://github.com/HammoTime/perfuse-video-player/wiki/Troubleshooting) · [Tune into a TV channel](https://github.com/HammoTime/perfuse-video-player/wiki/TV-and-Radio#watch-a-tv-channel)
