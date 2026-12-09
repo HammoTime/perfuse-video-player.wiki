@@ -6,6 +6,8 @@
 
 Perfuse streams the original file into its built-in player. When you’re done, use **Close player and save progress** at the top left. Perfuse sends your position to the server that holds the title.
 
+For a trip, choose a version on the detail page and select **Download**. Start it from **Downloads** to play the saved file and keep your place on this PC. [Save a title for offline playback](https://github.com/HammoTime/perfuse-video-player/wiki/Libraries-and-search#save-a-title-for-offline-playback)
+
 ## Use the player
 
 | To do this | Use |
@@ -18,7 +20,7 @@ Perfuse streams the original file into its built-in player. When you’re done, 
 | Change playback speed | Select the speed button, usually **1×**, and choose a speed from **0.5×** to **2×** |
 | Go fullscreen or return to the window | Press **F11** to toggle fullscreen, or **Esc** to leave it |
 
-For a series, **Next episode** and **Previous episode** move between episodes. Let an episode finish and Perfuse starts the next one when available, including across seasons.
+When playing a series from a server, **Next episode** and **Previous episode** move between episodes. Let an episode finish and Perfuse starts the next one when available, including across seasons. For downloaded episodes, choose the next one from **Downloads**.
 
 ## Keep video above another window
 

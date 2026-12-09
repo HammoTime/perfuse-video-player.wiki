@@ -6,13 +6,21 @@ Use **Home** at the top of the sidebar to pick up where you left off across your
 
 In a large library, use **Next page** and **Previous page** to move through the catalogue. Choose **Refresh** on a server’s Home or library screen to pick up changes. The top-level Home has a **Refresh servers** button for checking all your connections together.
 
+## Save a title for offline playback
+
+1. While connected, open a film, an individual TV episode or an audiobook. For video, choose the copy you want under **Playback → Version**. For a book, Perfuse saves all the audio files together with the chapter timeline.
+2. Choose **Download**. Open **Downloads** in the sidebar to check progress or cancel the transfer. Wait for **Play** to appear before you disconnect.
+3. When you’re offline, choose **Play** next to the title in **Downloads**. If Perfuse opens on the sign-in screen, choose **Open downloads**. Your saved copy has its own playback position on this PC.
+
+Plex supports single-file films and episodes when you sign in as the server owner. For Jellyfin and Audiobookshelf, your server account needs permission to download. Saved copies stay on this Windows account after you sign out. To free the space, choose **Remove** beside the title and confirm **Remove download**.
+
 ## Search across servers
 
 1. While browsing, press **Ctrl+K** or click **Search all libraries** in the title bar.
 2. Type part of a film, show, episode or audiobook title. Perfuse shows cached matches straight away, then checks the connected servers when you pause typing.
 3. Click a result, or move through the list with the **Up** and **Down** arrows and press **Enter**. Each row shows the type of title and the server it came from, which helps if you have two copies. Use **Show more matches** for a longer list, or **Esc** to close it.
 
-Search covers the libraries you’ve made visible. A result marked **Offline** comes from a saved title listing. You’ll need to reconnect to that server to play it. If results look incomplete, give **Checking libraries…** time to finish and check the connection for any unavailable server.
+Search covers the libraries you’ve made visible. A result marked **Offline** comes from a saved title listing. To play it, open your saved copy in **Downloads** or reconnect to the server. If results look incomplete, give **Checking libraries…** time to finish and check the connection for any unavailable server.
 
 ## Organise your sidebar
 

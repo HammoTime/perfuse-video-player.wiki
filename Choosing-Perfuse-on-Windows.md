@@ -6,7 +6,7 @@ Press **Ctrl+K** and type part of a title. Perfuse searches your visible librari
 
 Plex already searches across Plex servers, and Discover can tell you which streaming service carries a film. Perfuse is a better fit when the question is “Which of *my* servers has it?” and the answer might be Jellyfin or Audiobookshelf. [Plex Discover](https://support.plex.tv/articles/discover/)
 
-If you choose **Remember me**, Perfuse keeps the server’s sign-in token in Windows Credential Manager. It saves the title index and artwork separately on your PC, so you can recognise a cached result while a server is offline. Playing it still requires a connection to that server.
+If you choose **Remember me**, Perfuse keeps the server’s sign-in token in Windows Credential Manager. It saves the title index and artwork separately on your PC, so you can recognise a cached result while a server is offline. If you downloaded the title before disconnecting, open **Downloads** to play the saved copy.
 
 ## Put your collection on the air
 
@@ -28,7 +28,7 @@ On Windows, Perfuse uses DirectX 11 for video output and selects hardware decodi
 | --- | --- |
 | At home, with occasional Wi-Fi dips | Perfuse reads up to five minutes ahead into a temporary disk cache. The **Buffered** counter shows what’s already on your PC. You can seek within that footage or keep watching through a brief interruption. |
 | Away from home, on a consistently slow link | Perfuse needs enough bandwidth for the selected original. Choose a lower-bitrate copy if you have one. If you need the server to make a smaller stream on demand, Plex and Jellyfin clients can request a transcode. [Plex streaming modes](https://support.plex.tv/articles/200430303-streaming-overview/) · [Jellyfin transcoding](https://jellyfin.org/docs/general/post-install/transcoding/) |
-| On a flight with no connection | Plex for Windows can download films in advance for eligible Plex Pass users. Perfuse’s temporary buffer lasts for the playback session. [Plex desktop downloads](https://support.plex.tv/articles/downloads-on-desktop/) |
+| On a flight with no connection | Before you leave, download a film, episode or audiobook in Perfuse. Open **Downloads** to play it on the plane, even if you’ve restarted Perfuse. Plex for Windows also offers downloads for eligible Plex Pass users. [Save a title for offline playback](https://github.com/HammoTime/perfuse-video-player/wiki/Libraries-and-search#save-a-title-for-offline-playback) · [Plex desktop downloads](https://support.plex.tv/articles/downloads-on-desktop/) |
 
 ## Keep listening while you browse
 
