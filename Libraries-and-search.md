@@ -8,9 +8,15 @@ In a large library, use **Next page** and **Previous page** to move through the 
 
 ## Save a title for offline playback
 
-1. While connected, open a film, an individual TV episode or an audiobook. For video, choose the copy you want under **Playback → Version**. For a book, Perfuse saves all the audio files together with the chapter timeline.
-2. Choose **Download**. Open **Downloads** in the sidebar to check progress or cancel the transfer. Wait for **Play** to appear before you disconnect.
-3. When you’re offline, choose **Play** next to the title in **Downloads**. If Perfuse opens on the sign-in screen, choose **Open downloads**. Your saved copy has its own playback position on this PC.
+Start the download while you’re connected to the server.
+
+- **One title.** Use the download arrow on a film or audiobook card, beside an episode in its season, or beside a search result. For video, Perfuse uses **Servers & settings → Playback → Preferred original file** to choose an available version. For an audiobook, it saves all the audio files and keeps the chapter timeline together.
+- **A particular video version.** Open the film or episode, choose the copy you want under **Playback → Version** and select **Download**.
+- **A whole show or season.** Use the arrow on the show or season and confirm **Download show** or **Download season**. Perfuse skips episode versions already saved on this PC.
+
+Open **Downloads** in the sidebar to check progress or cancel a transfer. Wait for **Play** to appear before you disconnect.
+
+When you’re offline, choose **Play** next to the title in **Downloads**. If Perfuse opens on the sign-in screen, choose **Open downloads**. Your saved copy has its own playback position on this PC.
 
 Plex supports single-file films and episodes when you sign in as the server owner. For Jellyfin and Audiobookshelf, your server account needs permission to download. Saved copies stay on this Windows account after you sign out. To free the space, choose **Remove** beside the title and confirm **Remove download**.
 
