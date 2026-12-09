@@ -8,6 +8,7 @@ Perfuse brings your Plex, Jellyfin and Audiobookshelf libraries to one Windows p
 
 | I want to… | Where to go |
 | --- | --- |
+| Decide whether to use Perfuse, Plex or Jellyfin on my PC | [Choosing Perfuse on Windows](https://github.com/HammoTime/perfuse-video-player/wiki/Choosing-Perfuse-on-Windows) |
 | Add Plex, use Jellyfin Quick Connect or sign in to Audiobookshelf | [Getting started](https://github.com/HammoTime/perfuse-video-player/wiki/Getting-started) |
 | Find a title across servers, hide a library or rearrange the sidebar | [Libraries and search](https://github.com/HammoTime/perfuse-video-player/wiki/Libraries-and-search) |
 | See what’s on now or tune into a chapter without changing my saved place | [TV and Radio](https://github.com/HammoTime/perfuse-video-player/wiki/TV-and-Radio) |
