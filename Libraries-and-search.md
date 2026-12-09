@@ -1,39 +1,27 @@
-Use **Home** at the top of the sidebar to pick up where you left off across your servers. Choose **Home** under a particular server to see that server’s shelves, or select one of its named libraries to browse the full collection.
-
-## Pick something to play
-
-**Continue Watching** and **Continue Listening** take you back to films, episodes and books already in progress. On a server’s Home screen, **Recently Added** shows what’s new in the collection. Open a title to see its details and playback options. For a TV series, open the show and then a season to choose an episode.
-
-In a large library, use **Next page** and **Previous page** to move through the catalogue. Choose **Refresh** on a server’s Home or library screen to pick up changes. The top-level Home has a **Refresh servers** button for checking all your connections together.
-
-## Save a title for offline playback
-
-Start the download while you’re connected to the server.
-
-- **One title.** Use the download arrow on a film or audiobook card, beside an episode in its season, or beside a search result. For video, Perfuse uses **Servers & settings → Playback → Preferred original file** to choose an available version. For an audiobook, it saves all the audio files and keeps the chapter timeline together.
-- **A particular video version.** Open the film or episode, choose the copy you want under **Playback → Version** and select **Download**.
-- **A whole show or season.** Use the arrow on the show or season and confirm **Download show** or **Download season**. Perfuse skips episode versions already saved on this PC.
-
-Open **Downloads** in the sidebar to check progress or cancel a transfer. Wait for **Play** to appear before you disconnect.
-
-When you’re offline, choose **Play** next to the title in **Downloads**. If Perfuse opens on the sign-in screen, choose **Open downloads**. Your saved copy has its own playback position on this PC.
-
-Plex supports single-file films and episodes when you sign in as the server owner. For Jellyfin and Audiobookshelf, your server account needs permission to download. Saved copies stay on this Windows account after you sign out. To free the space, choose **Remove** beside the title and confirm **Remove download**.
+If you remember the title but can’t remember which server has it, press **Ctrl+K** while browsing. If you want to carry on with last night’s film or book, open **Home** at the top of the sidebar.
 
 ## Search across servers
 
-1. While browsing, press **Ctrl+K** or click **Search all libraries** in the title bar.
-2. Type part of a film, show, episode or audiobook title. Perfuse shows cached matches straight away, then checks the connected servers when you pause typing.
-3. Click a result, or move through the list with the **Up** and **Down** arrows and press **Enter**. Each row shows the type of title and the server it came from, which helps if you have two copies. Use **Show more matches** for a longer list, or **Esc** to close it.
+1. Press **Ctrl+K** or select **Search all libraries** in the title bar. Type part of a film, show, episode or audiobook title.
+2. Look at the server name beside each match. If you have copies on two servers, you can choose which one to open. Perfuse shows matches it has already indexed while it checks your connected servers.
+3. Select the result, or use the **Up** and **Down** arrow keys and press **Enter**. **Show more matches** expands the list. **Esc** closes it.
 
-Search covers the libraries you’ve made visible. A result marked **Offline** comes from a saved title listing. To play it, open your saved copy in **Downloads** or reconnect to the server. If results look incomplete, give **Checking libraries…** time to finish and check the connection for any unavailable server.
+An **Offline** match means Perfuse remembers the title and its server is offline. If you downloaded that title, open **Downloads** in the sidebar to play your copy. To stream the original, reconnect to the server.
+
+## Pick something to play
+
+The top-level **Home** gathers **Continue Watching** and **Continue Listening** across your servers. For one server’s shelves, including **Recently Added**, choose **Home** beneath its name. To see the full catalogue, select a library in the sidebar. Use **Next page** and **Previous page** for longer lists.
+
+Open a film or book to see its details. For an episode, open the show, choose the season and select the episode. If you’ve just added something on the server, choose **Refresh** in the library.
 
 ## Organise your sidebar
 
-- **Choose your libraries.** Open **Servers & settings → Servers**, expand a server and use **Visible libraries** to show or hide individual libraries. This also changes what feeds Home, global search and the TV or Radio guide.
-- **Order the libraries on one server.** When an online server has several libraries, use **Sort libraries** next to its sidebar heading. Choose server order, alphabetical order in either direction or **Movies, then TV**. For your own order, drag the library rows or right-click a library and choose **Move up** or **Move down**.
-- **Name and order your servers.** In **Servers & settings → Servers**, choose **Rename server**, enter a display name and select **Save name**. Drag a server’s reorder handle to change where it appears in the sidebar.
+Open **Servers & settings → Servers**, expand the server and select the libraries you want under **Visible libraries**. That choice controls what appears in the sidebar, on Home, in search and in the TV or Radio guide.
 
-If a title is missing, first check that its library is visible and that your server account can access it. Refresh the library, then search again. [Troubleshooting](https://github.com/HammoTime/perfuse-video-player/wiki/Troubleshooting)
+When a server has several visible libraries, select **Sort libraries** next to its sidebar heading for **Server order**, alphabetical order or **Movies, then TV**. To put a favourite first, drag its library row into place or right-click it and choose **Move up**. Under **Servers & settings → Servers**, you can also drag the servers into order or use **Rename server** and **Save name** to give them distinct names.
 
-[Connect a server](https://github.com/HammoTime/perfuse-video-player/wiki/Getting-started) · [Video playback](https://github.com/HammoTime/perfuse-video-player/wiki/Video-playback) · [User guide](https://github.com/HammoTime/perfuse-video-player/wiki/Home)
+If a title still seems to be missing, check it’s visible to the same account in the server’s own library. Wait for **Checking libraries…** to finish in Perfuse. If a server is unavailable, open the top-level **Home** and choose **Refresh servers**. [Troubleshoot a missing title or server](https://github.com/HammoTime/perfuse-video-player/wiki/Troubleshooting)
+
+## Save a title for offline playback
+
+Open the title while connected and select **Download**. Once **Play** appears beside it in **Downloads**, you can take it offline. [Save a film, season or audiobook and play it offline](https://github.com/HammoTime/perfuse-video-player/wiki/Downloads)
